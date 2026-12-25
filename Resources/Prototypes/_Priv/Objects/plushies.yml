@@ -1,0 +1,485 @@
+#aria
+- type: entity
+  parent: PlushieHuman
+  id: PPlushieAria
+  name: captain plushie
+  description: A novelty doll designed for hair brushing. The hat is stitched on, though.
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+      - state: inhand-right
+  - type: EmitSoundOnUse
+    sound: &PlushieHuman
+      path: /Audio/Voice/Human/femalescream_1.ogg
+      params:
+        volume: -8
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Voice/Human/femalescream_2.ogg
+      params:
+        volume: -8
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+      params:
+        volume: -8
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/Voice/Human/femalescream_4.ogg
+      params:
+        volume: -8
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/Voice/Human/femalescream_1.ogg
+      params:
+        volume: -8
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Voice/Human/femalescream_4.ogg
+      params:
+        volume: -8
+  - type: EmitSoundOnTrigger
+    sound:
+      path: /Audio/Voice/Human/femalescream_5.ogg
+      params:
+        volume: -8
+
+#florence
+- type: entity
+  parent: BasePlushie
+  id: PPlushieFlorence
+  name: cow plushie
+  description: It's a little squishy... there's a hole in the bottom.
+  components:
+  #sounds
+  - type: EmitSoundOnUse
+    sound: &PlushieScreamer
+      path: /Audio/_Priv/Voice/florenceplush1.ogg
+      params:
+        volume: 1
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/_Priv/Voice/florenceplush3.ogg
+      params:
+        volume: 1
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/_Priv/Voice/florenceplush4.ogg
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/_Priv/Voice/florenceplush2.ogg
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/_Priv/Voice/florenceplush4.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      path: /Audio/_Priv/Voice/florenceplush3.ogg
+  #sprites
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+      - state: inhand-right
+  #misc
+  - type: MeleeWeapon
+    attackRate: 10
+    soundHit:
+      path: /Audio/_Priv/Voice/florenceplush2.ogg
+      params:
+        volume: 1
+    damage:
+      types:
+        Structural: 150
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 20
+        reagents:
+        - ReagentId: Cum
+          Quantity: 10
+
+#florian
+- type: entity
+  parent: PlushieHuman
+  id: PPlushieFlorian
+  name: first mate plushie
+  description: Despite how soft its felted skin is, its hands are made of actual metal. Ouch.
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+      - state: inhand-right
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/_Goobstation/Voice/Vox/vox_click.ogg
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Voice/Moth/moth_chitter.ogg
+  - type: EmitSoundOnCollide
+    sound:
+      collection: FlorianScreams
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      collection: FlorianScreams
+  - type: MeleeWeapon
+    attackRate: 5
+    sound:
+      collection: FlorianScreams
+    damage:
+      types:
+        Blunt: 1
+    hidden: true
+
+#dog
+- type: entity
+  parent: BasePlushie
+  id: PPlushieVulp
+  name: vulpkanin plushie
+  description: The hair on this plushie is phosphorescently bright. It's also tangled beyond saving.
+  components:
+  - type: Clothing
+    quickEquip: false
+    sprite: _Priv/Entities/Objects/Fun/halleyplush.rsi
+    slots:
+    - HEAD
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/halleyplush.rsi
+    state: icon
+  - type: EmitSoundOnUse
+    sound:
+      collection: DogBarks
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/Animals/fox_squeak.ogg
+  - type: EmitSoundOnLand
+    sound:
+      collection: FoxWhines
+  - type: EmitSoundOnActivate
+    sound:
+      collection: DogBarks
+  - type: MeleeWeapon
+    attackRate: 10
+    damage:
+      types:
+        Slash: 0.5
+    soundHit:
+      collection: DogGrowls
+
+#iris
+- type: entity
+  parent: PlushieMoth
+  id: PPlushieIris
+  name: quartermaster plushie
+  description: Brass knuckles and hairflower included.
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+      - state: inhand-right
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Voice/Moth/moth_squeak.ogg
+    damage:
+      types:
+        Blunt: 5
+    hidden: true
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/Voice/Moth/moth_squeak.ogg
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/Voice/Moth/moth_scream.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/_FarHorizons/Voice/Proto/Moth/moth_cry.ogg
+
+#kirin
+- type: entity
+  parent: PlushieSnake
+  id: PPlushieKirin
+  name: worn snake plushie
+  description: A stuffed toy resembling a snake, curiously bandaged instead of stitched back together. One of its eyes is missing...
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+    quickEquip: false
+    slots:
+    - NECK
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+      - state: inhand-right
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 10
+        reagents:
+        - ReagentId: Amatoxin
+          Quantity: 10
+#sounds
+  - type: EmitSoundOnUse
+    sound:
+      collection: LynnUse
+      params:
+        volume: 1
+  - type: EmitSoundOnLand
+    sound:
+      collection: LynnLand
+      params:
+        volume: 1
+  - type: EmitSoundOnActivate
+    sound:
+      collection: LynnActivate
+  - type: EmitSoundOnCollide
+    sound:
+      collection: LynnCollide
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      collection: LynnUse
+  - type: MeleeWeapon
+    attackrate: 10
+    soundhit:
+      collection: LynnHit
+      params:
+        volume: 1
+
+#luca
+- type: entity
+  parent: PlushieHuman
+  id: PPlushieLuca
+  name: doomed plushie
+  description: This thing looks exhausted. Somehow, you get the impression he is part of several minorities.
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/lucaplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/lucaplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/lucaplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/lucaplush.rsi
+      - state: inhand-right
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 20
+        reagents:
+        - ReagentId: Gestalzitine
+          Quantity: 10
+  #sounds
+  - type: EmitSoundOnUse
+    sound:
+      collection: LucaNoises
+  - type: EmitSoundOnActivate
+    sound:
+      collection: LucaNoises
+
+#lynn
+- type: entity
+  parent: PlushieHuman
+  id: PPlushieLynn
+  name: darling plushie
+  description: Despite everything, she smiles brightly. Anything you tell her falls flat on an indifferent grin.
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/lynnplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/lynnplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/lynnplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/lynnplush.rsi
+      - state: inhand-right
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 20
+        reagents:
+        - ReagentId: Laughter
+          Quantity: 10
+  #sounds
+  - type: EmitSoundOnUse
+    sound:
+      collection: LynnUse
+      params:
+        volume: 1
+  - type: EmitSoundOnLand
+    sound:
+      collection: LynnLand
+      params:
+        volume: 1
+  - type: EmitSoundOnActivate
+    sound:
+      collection: LynnActivate
+  - type: EmitSoundOnCollide
+    sound:
+      collection: LynnCollide
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      collection: LynnUse
+  - type: MeleeWeapon
+    attackRate: 5
+    soundHit:
+      collection: LynnHit
+
+#hale
+- type: entity
+  parent: PlushieHuman
+  id: PPlushieHale
+  name: devout plushie
+  description: However hard you press into this plushie, your force doesn't leave a mark. Is this supposed to be a pirate...?
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/haleplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/haleplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/haleplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/haleplush.rsi
+      - state: inhand-right
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 20
+        reagents:
+        - ReagentId: Heroin
+          Quantity: 10
+  #sounds
+  - type: EmitSoundOnLand
+    sound:
+      collection: HaleNoises
+  - type: EmitSoundOnCollide
+    sound:
+      collection: HaleNoises
+  - type: EmitSoundOnUse
+    sound:
+      collection: HaleNoises
+  - type: EmitSoundOnActivate
+    sound:
+      collection: HaleNoises
+  - type: MeleeWeapon
+    attackRate: 5
+    soundHit:
+      collection: HaleNoises
+
+#nico
+- type: entity
+  parent: PlushieHuman
+  id: PPlushieNico
+  name: dissolute plushie
+  description: You get the willies just looking at this plushie. It radiates filial piety. Repulsive.
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/nicoplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/nicoplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/nicoplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/nicoplush.rsi
+      - state: inhand-right
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 20
+        reagents:
+        - ReagentId: Ammonia
+          Quantity: 10
+  #sounds
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/_Goobstation/Wraith/Mobs/mechmonstrositylaugh.ogg
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/_WG/Xenonids/Voice/Xeno/larva_talk3.ogg
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/_WG/Xenonids/Voice/Xeno/alien_help1.ogg
+  - type: EmitSoundOnActivate
+    sound:
+        path: /Audio/_WG/Xenonids/Voice/Xeno/alien_talk3.ogg
+  - type: MeleeWeapon
+    attackRate: 5
+    soundHit:
+      path: /Audio/_WG/Xenonids/Xeno/alien_pounce.ogg
