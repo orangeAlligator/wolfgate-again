@@ -1,0 +1,70 @@
+- type: entity
+  name: pill
+  suffix: Samhain
+  parent: Pill
+  id: PillSamhain
+  description: "Your pills: an improvised mix of immunosuppressant and anti-inflammatory agents. May have psychoactive properties."
+  components:
+  - type: Pill
+    pillType: 17
+  - type: Sprite
+    state: pill18
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 20
+        reagents:
+        - ReagentId: WGAnvil
+          Quantity: 5
+        - ReagentId: Spaceacillin
+          Quantity: 5
+        - ReagentId: Meroxzine
+          Quantity: 3
+        - ReagentId: Sugar
+          Quantity: 1
+        - ReagentId: JuiceBerry
+          Quantity: 1
+
+- type: entity
+  parent: PillCanister
+  id: PillCanisterSamhain
+  suffix: Samhain
+  description: "The label has a set of letters scribbled onto it, but doesn't actually name the contents."
+  components:
+  - type: StorageFill
+    contents:
+    - id: PillSamhain
+      amount: 10
+
+- type: entity
+  name: pill
+  suffix: Pomelustine
+  parent: Pill
+  id: PillPom
+  components:
+  - type: Pill
+    pillType: 4
+  - type: Sprite
+    state: pill5
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 20
+        reagents:
+        - ReagentId: Pomelustine
+          Quantity: 15
+        - ReagentId: JuicePomegranate
+          Quantity: 3
+        - ReagentId: Sugar
+          Quantity: 1
+
+- type: entity
+  parent: PillCanister
+  id: PillCanisterPom
+  suffix: Pomelustine
+  description: "The label has a set of letters scribbled onto it, but doesn't actually name the contents."
+  components:
+  - type: StorageFill
+    contents:
+    - id: PillPom
+      amount: 10
