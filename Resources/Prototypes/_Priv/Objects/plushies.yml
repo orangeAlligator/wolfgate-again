@@ -119,7 +119,7 @@
       food:
         maxVol: 20
         reagents:
-        - ReagentId: Cum
+        - ReagentId: WGCum
           Quantity: 10
 
 #florian
@@ -417,7 +417,7 @@
       food:
         maxVol: 20
         reagents:
-        - ReagentId: Heroin
+        - ReagentId: WGHeroin
           Quantity: 10
   #sounds
   - type: EmitSoundOnLand

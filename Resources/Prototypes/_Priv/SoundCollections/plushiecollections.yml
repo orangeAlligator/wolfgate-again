@@ -41,7 +41,7 @@
   - /Audio/Voice/Human/malescream_5.ogg
 
 - type: soundCollection
-  id: LynnActivates
+  id: LynnActivate
   files:
   - /Audio/_Priv/Voice/lynnplush_activate1.ogg
   - /Audio/_Priv/Voice/lynnplush_activate2.ogg
@@ -68,6 +68,13 @@
   files:
   - /Audio/_Priv/Voice/lynnplush_land1.ogg
   - /Audio/_Priv/Voice/lynnplush_land2.ogg
+
+- type: soundCollection
+  id: LynnUse
+  files:
+  - /Audio/_Priv/Voice/lynnplush_use1.ogg
+  - /Audio/_Priv/Voice/lynnplush_use2.ogg
+  - /Audio/_Priv/Voice/lynnplush_use3.ogg
 
 - type: soundCollection
   id: LucaNoises
