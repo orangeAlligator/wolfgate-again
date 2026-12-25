@@ -1,5 +1,5 @@
 - type: vessel
-  id: WFBratan
+  id: WGBratan
   parent: BaseVessel
   name: 'ZPB Bratan'
   description: 'Gerster''s Bratan, modified and shortened after a few too many accidents. Seems to require a special voucher.'
@@ -16,7 +16,7 @@
   - AME
 
 - type: gameMap
-  id: WFBratan
+  id: WGBratan
   mapName: 'ZPB Bratan'
   mapPath: /SharedMaps/_WG/Community/bratan2.yml
   minPlayers: 0

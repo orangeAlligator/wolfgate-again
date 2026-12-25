@@ -1,7 +1,7 @@
 # Francesca's Bratan voucher
 - type: entity
   parent: BaseShipVoucher
-  id: WFShipVoucherBratan
+  id: WGShipVoucherBratan
   name: Bratan ship voucher
   description: Allows you to pull the Bratan out of storage.
   components:
@@ -18,12 +18,12 @@
     destroyOnEmpty: true
     companyName: PB
     vessels:
-    - WFBratan
+    - WGBratan
 
 # Samhain's Mudskipper voucher
 - type: entity
   parent: BaseShipVoucher
-  id: WFShipVoucherMudskipper
+  id: WGShipVoucherMudskipper
   name: Mudskipper ship voucher
   description: Allows you to pull her out of storage.
   components:
@@ -40,4 +40,4 @@
     destroyOnEmpty: true
     companyName: SK
     vessels:
-    - WFMudskipper
+    - WGMudskipper
