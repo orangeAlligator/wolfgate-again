@@ -6,19 +6,19 @@
   description: A novelty doll designed for hair brushing. The hat is stitched on, though.
   components:
   - type: Sprite
-    sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+    sprite: _Priv/Objects/Fun/ariaplush.rsi
     state: icon
   - type: Clothing
-    sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+    sprite: _Priv/Objects/Fun/ariaplush.rsi
     quickEquip: false
     slots:
     - HEAD
     inhandVisuals:
       left:
-      - sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+      - sprite: _Priv/Objects/Fun/ariaplush.rsi
       - state: inhand-left
       right:
-      - sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+      - sprite: _Priv/Objects/Fun/ariaplush.rsi
       - state: inhand-right
   - type: EmitSoundOnUse
     sound: &PlushieHuman
@@ -90,19 +90,19 @@
       path: /Audio/_Priv/Voice/florenceplush3.ogg
   #sprites
   - type: Sprite
-    sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+    sprite: _Priv/Objects/Fun/florenceplush.rsi
     state: icon
   - type: Clothing
-    sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+    sprite: _Priv/Objects/Fun/florenceplush.rsi
     quickEquip: false
     slots:
     - HEAD
     inhandVisuals:
       left:
-      - sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+      - sprite: _Priv/Objects/Fun/florenceplush.rsi
       - state: inhand-left
       right:
-      - sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+      - sprite: _Priv/Objects/Fun/florenceplush.rsi
       - state: inhand-right
   #misc
   - type: MeleeWeapon
@@ -130,19 +130,19 @@
   description: Despite how soft its felted skin is, its hands are made of actual metal. Ouch.
   components:
   - type: Sprite
-    sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+    sprite: _Priv/Objects/Fun/florianplush.rsi
     state: icon
   - type: Clothing
-    sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+    sprite: _Priv/Objects/Fun/florianplush.rsi
     quickEquip: false
     slots:
     - HEAD
     inhandVisuals:
       left:
-      - sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+      - sprite: _Priv/Objects/Fun/florianplush.rsi
       - state: inhand-left
       right:
-      - sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+      - sprite: _Priv/Objects/Fun/florianplush.rsi
       - state: inhand-right
   - type: EmitSoundOnActivate
     sound:
@@ -175,11 +175,18 @@
   components:
   - type: Clothing
     quickEquip: false
-    sprite: _Priv/Entities/Objects/Fun/halleyplush.rsi
+    sprite: _Priv/Objects/Fun/halleyplush.rsi
     slots:
     - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Objects/Fun/halleyplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Objects/Fun/halleyplush.rsi
+      - state: inhand-right
   - type: Sprite
-    sprite: _Priv/Entities/Objects/Fun/halleyplush.rsi
+    sprite: _Priv/Objects/Fun/halleyplush.rsi
     state: icon
   - type: EmitSoundOnUse
     sound:
@@ -209,19 +216,19 @@
   description: Brass knuckles and hairflower included.
   components:
   - type: Sprite
-    sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+    sprite: _Priv/Objects/Fun/irisplush.rsi
     state: icon
   - type: Clothing
-    sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+    sprite: _Priv/Objects/Fun/irisplush.rsi
     quickEquip: false
     slots:
     - HEAD
     inhandVisuals:
       left:
-      - sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+      - sprite: _Priv/Objects/Fun/irisplush.rsi
       - state: inhand-left
       right:
-      - sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+      - sprite: _Priv/Objects/Fun/irisplush.rsi
       - state: inhand-right
   - type: MeleeWeapon
     soundHit:
@@ -249,19 +256,19 @@
   description: A stuffed toy resembling a snake, curiously bandaged instead of stitched back together. One of its eyes is missing...
   components:
   - type: Sprite
-    sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+    sprite: _Priv/Objects/Fun/kirinplush.rsi
     state: icon
   - type: Clothing
-    sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+    sprite: _Priv/Objects/Fun/kirinplush.rsi
     quickEquip: false
     slots:
     - NECK
     inhandVisuals:
       left:
-      - sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+      - sprite: _Priv/Objects/Fun/kirinplush.rsi
       - state: inhand-left
       right:
-      - sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+      - sprite: _Priv/Objects/Fun/kirinplush.rsi
       - state: inhand-right
   - type: SolutionContainerManager
     solutions:
@@ -306,19 +313,19 @@
   description: This thing looks exhausted. Somehow, you get the impression he is part of several minorities.
   components:
   - type: Sprite
-    sprite: _Priv/Entities/Objects/Fun/lucaplush.rsi
+    sprite: _Priv/Objects/Fun/lucaplush.rsi
     state: icon
   - type: Clothing
-    sprite: _Priv/Entities/Objects/Fun/lucaplush.rsi
+    sprite: _Priv/Objects/Fun/lucaplush.rsi
     quickEquip: false
     slots:
     - HEAD
     inhandVisuals:
       left:
-      - sprite: _Priv/Entities/Objects/Fun/lucaplush.rsi
+      - sprite: _Priv/Objects/Fun/lucaplush.rsi
       - state: inhand-left
       right:
-      - sprite: _Priv/Entities/Objects/Fun/lucaplush.rsi
+      - sprite: _Priv/Objects/Fun/lucaplush.rsi
       - state: inhand-right
   - type: SolutionContainerManager
     solutions:
@@ -343,19 +350,19 @@
   description: Despite everything, she smiles brightly. Anything you tell her falls flat on an indifferent grin.
   components:
   - type: Sprite
-    sprite: _Priv/Entities/Objects/Fun/lynnplush.rsi
+    sprite: _Priv/Objects/Fun/lynnplush.rsi
     state: icon
   - type: Clothing
-    sprite: _Priv/Entities/Objects/Fun/lynnplush.rsi
+    sprite: _Priv/Objects/Fun/lynnplush.rsi
     quickEquip: false
     slots:
     - HEAD
     inhandVisuals:
       left:
-      - sprite: _Priv/Entities/Objects/Fun/lynnplush.rsi
+      - sprite: _Priv/Objects/Fun/lynnplush.rsi
       - state: inhand-left
       right:
-      - sprite: _Priv/Entities/Objects/Fun/lynnplush.rsi
+      - sprite: _Priv/Objects/Fun/lynnplush.rsi
       - state: inhand-right
   - type: SolutionContainerManager
     solutions:
@@ -398,19 +405,19 @@
   description: However hard you press into this plushie, your force doesn't leave a mark. Is this supposed to be a pirate...?
   components:
   - type: Sprite
-    sprite: _Priv/Entities/Objects/Fun/haleplush.rsi
+    sprite: _Priv/Objects/Fun/haleplush.rsi
     state: icon
   - type: Clothing
-    sprite: _Priv/Entities/Objects/Fun/haleplush.rsi
+    sprite: _Priv/Objects/Fun/haleplush.rsi
     quickEquip: false
     slots:
     - HEAD
     inhandVisuals:
       left:
-      - sprite: _Priv/Entities/Objects/Fun/haleplush.rsi
+      - sprite: _Priv/Objects/Fun/haleplush.rsi
       - state: inhand-left
       right:
-      - sprite: _Priv/Entities/Objects/Fun/haleplush.rsi
+      - sprite: _Priv/Objects/Fun/haleplush.rsi
       - state: inhand-right
   - type: SolutionContainerManager
     solutions:
@@ -445,19 +452,19 @@
   description: You get the willies just looking at this plushie. It radiates filial piety. Repulsive.
   components:
   - type: Sprite
-    sprite: _Priv/Entities/Objects/Fun/nicoplush.rsi
+    sprite: _Priv/Objects/Fun/nicoplush.rsi
     state: icon
   - type: Clothing
-    sprite: _Priv/Entities/Objects/Fun/nicoplush.rsi
+    sprite: _Priv/Objects/Fun/nicoplush.rsi
     quickEquip: false
     slots:
     - HEAD
     inhandVisuals:
       left:
-      - sprite: _Priv/Entities/Objects/Fun/nicoplush.rsi
+      - sprite: _Priv/Objects/Fun/nicoplush.rsi
       - state: inhand-left
       right:
-      - sprite: _Priv/Entities/Objects/Fun/nicoplush.rsi
+      - sprite: _Priv/Objects/Fun/nicoplush.rsi
       - state: inhand-right
   - type: SolutionContainerManager
     solutions:
