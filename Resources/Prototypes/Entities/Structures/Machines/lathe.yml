@@ -251,6 +251,7 @@
     - ChemistryStatic
     - SurgeryStatic
     - PartsStatic
+    - WGResearchDisksStatic # WOLFGATE(ResearchDisks): the research disk case
     dynamicPacks:
     - AdvancedTools
     - ScienceEquipment
@@ -341,6 +342,7 @@
     - NFScienceBoardsStatic # Frontier
     - NFServiceBoardsStatic # Frontier
     - NFSalvageBoardsStatic # Frontier
+    - WGAdBeaconBoardsStatic # WOLFGATE(AdBeacon): ad beacon board
     dynamicPacks:
     - MonoCloningBoards # Mono
     - MonoEconomyLatheBoards # Mono
